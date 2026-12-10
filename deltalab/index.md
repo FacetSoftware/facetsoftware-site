@@ -43,7 +43,7 @@ One-handed, in a hurry, on whatever signal reaches the ward. DeltaLab is built t
 
 Patient results travel between your device and the NHLS and nowhere else. We never see them, and we could not retrieve them if we wanted to.
 
-Your NHLS credentials are held in your phone's secure storage and sent only to the NHLS. There is no tracking and no advertising in the app. To help us fix faults, it sends crash reports and startup measurements to Expo, the service that delivers its updates; they never include patient information or your NHLS login.
+Your NHLS credentials are held in your phone's secure storage and sent only to the NHLS. There is no tracking and no advertising in the app. To help us fix faults, it sends crash reports and speed measurements to Expo, the service that delivers its updates; they never include patient information or your NHLS login.
 
 Results you have viewed are cached on your device so you can reopen them, and you can clear that cache at any time from the Recent tab or from Settings. Because it holds patient information, protect your phone with a passcode or biometrics, as you would any device you use to view patient records.
 
