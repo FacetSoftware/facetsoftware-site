@@ -25,7 +25,7 @@ Success means doctors download the app, and a senior clinician or manager who ch
 
 - The one job: **stop chasing bloods.** A doctor sees results as they arrive instead of phoning the lab or refreshing the portal.
 - **Scan. Tap. Sorted.**: scan the specimen barcode on the tube, tap the patient, and the results open flagged.
-- **Patient data never leaves the device.** Results travel only between the phone and the NHLS. Facet never sees them, and the app has no analytics, tracking, advertising or crash-reporting SDKs.
+- **Patient data never leaves the device.** Results travel only between the phone and the NHLS. Facet never sees them, and the app has no tracking or advertising. Since 2026-12-10 it sends crash reports and startup measurements to Expo (Expo Observe), scrubbed of anything patient-shaped: say so plainly wherever the site describes what the app collects, and never claim "no analytics" or "no crash reporting".
 - It uses the doctor's own NHLS login, so there is no new account and it shows only what that login can already see.
 
 ## Operating Context

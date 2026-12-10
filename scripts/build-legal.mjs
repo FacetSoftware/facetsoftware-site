@@ -29,7 +29,7 @@ const PAGES = [
     out: 'deltalab/privacy/index.html',
     url: 'https://facetsoftware.co.za/deltalab/privacy/',
     label: 'Privacy policy',
-    description: 'What DeltaLab does and does not collect. There is no DeltaLab server: patient data travels only between your device and the NHLS.',
+    description: 'What DeltaLab does and does not collect. Patient data travels only between your device and the NHLS, and never reaches us.',
     other: { href: '/deltalab/support/', text: 'Support' },
   },
   {
